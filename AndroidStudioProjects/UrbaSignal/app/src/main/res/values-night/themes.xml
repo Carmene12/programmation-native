@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Remplacez le parent par le style Material3 -->
+    <style name="Theme.UrbaSignal" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Couleurs de base -->
+        <item name="colorPrimary">@color/purple_200</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Couleur de la barre d'état (on utilise une couleur directe) -->
+        <item name="android:statusBarColor">@color/purple_700</item>
+    </style>
+</resources>
